@@ -1,0 +1,2 @@
+Unlocks the Demon Heart in Classic mode, making the Wall of Flesh drop it, allowing consumption and unlocking the 6th accessory slot.
+You can turn off the Wall of Flesh drop if you want; in case another mod is doing it.

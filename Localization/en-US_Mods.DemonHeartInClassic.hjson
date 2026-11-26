@@ -1,0 +1,10 @@
+Configs: {
+	Config: {
+		WallOfFleshDrop: {
+			Tooltip: ""
+			Label: Wall Of Flesh Drop
+		}
+
+		DisplayName: Config
+	}
+}
